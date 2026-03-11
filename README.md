@@ -7,6 +7,8 @@ I'm currently learning Rust and low-level data structures, because I realised th
 I'm looking for BlueMesh collaborators once I'm done with the first (v1.0.0) stable release, and am looking for people to remix the now-public BlueberryProject!
 Currently, I'm only collaborating with people I know in-person, but that will change in good time.
 
+I also joined forces with a friend to make a game and now I'm basically an unpaid code maintainer :(
+
 enjoy my projects i guess :)
 
 <!--
