@@ -1,5 +1,5 @@
 # it's babafun
-Hi! I'm babafun, a guy who likes making music, animations, and of course, coding games and tools!
+Hi! I'm babafun, a human who likes making music, animations, and of course, coding games and tools!
 
 enjoy my projects i guess :)
 
